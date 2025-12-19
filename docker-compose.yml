@@ -1,0 +1,4 @@
+environment:
+  POSTGRES_USER: postgres
+  POSTGRES_PASSWORD: asmat123
+  POSTGRES_DB: todos
